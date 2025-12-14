@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GetRemote 🚀
 
-## Getting Started
+**GetRemote** is a premium, high-performance job board platform built for the modern remote workforce. It features a stunning "VectorShift" aesthetic, real-time job management, and a robust admin dashboard.
 
-First, run the development server:
+## ✨ Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+*   **🎨 Premium Design**: Custom "VectorShift" UI with deep gradients, glassmorphism, and smooth Framer Motion animations.
+*   **👮‍♂️ Admin Dashboard**: Complete control to Post, Edit, and Delete jobs continuously.
+*   **⚡ Real-Time Updates**: Instant reflection of admin actions on the public job board (State Managed).
+*   **🔍 Advanced Search**: Filter by Category, Level, and Keywords with instant results.
+*   **🔐 Secure Authentication**: NextAuth.js integration with Role-Based Access Control (Admin/User).
+*   **📱 Fully Responsive**: Optimized for Mobile, Tablet, and Desktop.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tech Stack
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+*   **Framework**: Next.js 15 (App Router)
+*   **Styling**: Tailwind CSS v4
+*   **UI Components**: Shadcn/UI + Lucide Icons
+*   **State Management**: Zustand
+*   **Animation**: Framer Motion
+*   **Auth**: NextAuth.js
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Getting Started
 
-## Learn More
+1.  **Clone the repository**
+    ```bash
+    git clone https://github.com/om-prakash16/remotejob.git
+    cd remotejob
+    ```
 
-To learn more about Next.js, take a look at the following resources:
+2.  **Install dependencies**
+    ```bash
+    npm install
+    ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3.  **Run the development server**
+    ```bash
+    npm run dev
+    ```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+4.  **Open the app**
+    Visit [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Deploy on Vercel
+## 🔐 Admin Access
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+To access the Admin Panel:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+*   **URL**: Click "Sign In" on the Navbar.
+*   **Email**: `admin@example.com` (Any email containing "admin")
+*   **Password**: Any password (Mock Auth)
+
+## 📂 Project Structure
+
+*   `src/app/(public)`: Public facing pages (Home, Jobs, About).
+*   `src/app/(admin)`: Protected Admin dashboard.
+*   `src/components`: Reusable UI components.
+*   `src/lib`: Utilities, Store, and Auth configuration.
+
+---
+
+Built with ❤️ by Om Prakash.

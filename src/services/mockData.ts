@@ -1,0 +1,192 @@
+export const MOCK_JOBS = [
+    {
+        id: "job-1",
+        title: "Post-Close Analyst",
+        company: "Granite",
+        logo: "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=100&h=100&fit=crop",
+        location: "Remote (India)",
+        type: "Full-time",
+        salary: "₹12L - ₹18L",
+        postedAt: "2h ago",
+        requirements: ["Finance", "Analysis", "Excel"],
+        level: "Mid level",
+        category: "Finance",
+        isNew: true,
+        color: "bg-blue-100",
+        description: "Granite is looking for a detail-oriented analyst..."
+    },
+    {
+        id: "job-2",
+        title: "Generative AI Developer",
+        company: "Altisource",
+        logo: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=100&h=100&fit=crop",
+        location: "Remote",
+        type: "Contract",
+        salary: "₹25L - ₹40L",
+        postedAt: "5h ago",
+        requirements: ["Python", "LLMs", "PyTorch"],
+        level: "Senior",
+        category: "Engineering",
+        isNew: true,
+        color: "bg-green-100",
+        description: "Build the next generation of AI tools..."
+    },
+    {
+        id: "job-3",
+        title: "Product Designer",
+        company: "Linear",
+        logo: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100&h=100&fit=crop",
+        location: "Remote (Bangalore)",
+        type: "Full-time",
+        salary: "₹18L - ₹28L",
+        postedAt: "1d ago",
+        requirements: ["Figma", "Design Systems"],
+        level: "Mid level",
+        category: "Design",
+        isNew: false,
+        color: "bg-purple-100",
+        description: "Design beautiful interfaces for our users..."
+    },
+    {
+        id: "job-4",
+        title: "Post-Close Analyst",
+        company: "Granite",
+        logo: "https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=100&h=100&fit=crop",
+        location: "Remote (Bangalore)",
+        type: "Full-time",
+        salary: "Competitive",
+        postedAt: "Recently",
+        requirements: ["Mortgage", "Finance", "Analysis"],
+        level: "Mid Level",
+        category: "Finance",
+        isNew: true,
+        color: "bg-orange-100",
+        description: "Altisource is seeking a detail-oriented Post-Close Analyst to join their team in Bangalore, India. This full-time role involves ensuring the accuracy of US mortgage construction documents, managing budgets, and coordinating site inspections across the United States. The successful candidate will communicate extensively with lenders, contractors, and field inspectors, ensuring timely order fulfillment and transparent client updates in a fast-paced environment.",
+        responsibilities: [
+            "Review and update construction documents in the system to ensure completeness and accuracy.",
+            "Maintain and update construction budget details while placing inspection orders with field inspectors.",
+            "Assign inspection orders to nearby inspectors and track their acceptance and scheduling within the stipulated timeframe.",
+            "Communicate effectively with lenders, contractors, and field inspectors via calls and emails to obtain missing or required documentation.",
+            "Coordinate with stakeholders through email and phone communication to ensure order fulfillment.",
+            "Schedule and manage site inspections with field inspectors across the United States, following up to expedite order completion.",
+            "Notify clients about order status updates via emails and chat messages to ensure transparency and efficiency."
+        ],
+        skills: [
+            "Graduate",
+            "Excellent attention to detail in reviewing documentation and identifying gaps",
+            "Excellent communication skills to interact with clients, contractors, and inspectors",
+            "Ability to multitask and meet deadlines in a fast-paced environment",
+            "Experience in US mortgage documents review process"
+        ],
+        companyBio: "Altisource is a financially successful, billion-dollar company that maintains a start-up feel, driven by innovation and collaboration. They are a tech-enabled services provider focused on making an immediate impact, offering challenging work and career development opportunities within a dynamic environment.",
+        editorialAnalysis: {
+            nutshell: "This role involves meticulous review and management of US mortgage construction documents and budgets, coordinating extensively with various stakeholders including lenders, contractors, and field inspectors to ensure timely completion of site inspections and transparent client communication.",
+            dailyTasks: "A typical day would involve diving into construction documents to verify their accuracy and completeness within the system, followed by maintaining budget details and dispatching inspection orders to field inspectors. You'd spend a significant portion of your time communicating via calls and emails with lenders and contractors to gather necessary paperwork, and then scheduling and tracking site inspections across the US, ensuring clients are kept informed of progress.",
+            pros: "Altisource offers a stable yet dynamic environment, described as a 'billion-dollar company that feels like a start-up,' which suggests opportunities for impact and growth. The company also provides competitive salaries, a 401k match, and generous PTO, indicating a strong commitment to employee well-being and financial security.",
+            cons: "While the role is based in India, a key responsibility involves coordinating with field inspectors across the United States, which will require working with US time zones. The job also demands excellent attention to detail and the ability to multitask in a fast-paced environment, which could be demanding for some candidates."
+        },
+        growthOpportunities: {
+            skills: "In this role, you'll significantly enhance your project coordination and stakeholder management skills by liaising with diverse parties like lenders, contractors, and inspectors. You'll also sharpen your analytical abilities through meticulous document review and budget maintenance, alongside developing robust communication and time management skills in a fast-paced, deadline-driven environment.",
+            careerPath: "Starting as a Post-Close Analyst, you could advance into senior analyst roles, potentially specializing in specific areas of mortgage operations or compliance. With further experience, opportunities might arise in team leadership, project management within the mortgage or financial services sector, or even transitioning into quality assurance or process improvement roles.",
+            assets: "You'll build a strong foundation in US mortgage document processes and construction finance, gaining invaluable industry-specific knowledge. This role will also allow you to develop a track record of successful coordination and client communication, which are highly transferable skills, and potentially contribute to process improvements or system enhancements, showcasing your problem-solving capabilities."
+        },
+        applicationGuide: {
+            resumeTips: "Candidates should emphasize 'US mortgage documents review,' 'attention to detail,' 'communication skills,' 'multitasking,' 'deadline management,' 'stakeholder coordination,' and 'client communication' in their resumes.",
+            standoutTips: "To stand out, highlight specific instances where you've successfully managed complex documentation or coordinated multiple parties under tight deadlines, especially within a financial or mortgage context. During interviews, demonstrate your meticulousness and strong communication by providing clear, structured answers and asking insightful questions about Altisource's processes or client base. Emphasize your ability to adapt to a fast-paced environment and your proactive approach to problem-solving."
+        },
+        remoteReadiness: {
+            perks: "The job description does not specify any additional benefits or perks for a remote setup, as this role appears to be office-based in Bangalore, India.",
+            salaryRange: "Not specified by the company.",
+            compensation: "Altisource offers competitive base salaries, 401k plans with company matching, and generous paid time off including holidays and 19 accrued PTO days, totaling 28 paid days per year. Employees also benefit from various engagement activities and opportunities to participate in community service initiatives.",
+            base: "India",
+            timeZone: "Asia/Kolkata"
+        },
+        industry: "Banking & Financial Services, Information Technology (IT)",
+        experience: "Mid-Level"
+    },
+    {
+        id: "job-5",
+        title: "Growth Marketing Manager",
+        company: "Cred",
+        logo: "https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=100&h=100&fit=crop",
+        location: "Remote",
+        type: "Full-time",
+        salary: "₹20L - ₹35L",
+        postedAt: "3d ago",
+        requirements: ["SEO", "Analytics", "Copy"],
+        level: "Lead",
+        category: "Marketing",
+        isNew: false,
+        color: "bg-pink-100",
+        description: "Drive growth for our new products..."
+    },
+    {
+        id: "job-6",
+        title: "Frontend Developer",
+        company: "Zerodha",
+        logo: "https://images.unsplash.com/photo-1527980965255-d3b416303d12?w=100&h=100&fit=crop",
+        location: "Remote (India)",
+        type: "Full-time",
+        salary: "₹15L - ₹25L",
+        postedAt: "4d ago",
+        requirements: ["Vue.js", "TypeScript"],
+        level: "Mid level",
+        category: "Engineering",
+        isNew: false,
+        color: "bg-cyan-100",
+        description: "Build fast and responsive trading UIs..."
+    },
+    {
+        id: "job-7",
+        title: "Software Engineer Intern",
+        company: "Microsoft",
+        logo: "https://images.unsplash.com/photo-1583324113626-70df0f4deaab?w=100&h=100&fit=crop",
+        location: "Remote",
+        type: "Internship",
+        salary: "₹30K - ₹50K / mo",
+        postedAt: "1h ago",
+        requirements: ["Java", "C++", "DSA"],
+        level: "Intern",
+        category: "Engineering",
+        isNew: true,
+        color: "bg-blue-100",
+        description: "Kickstart your career with our summer internship program..."
+    },
+    {
+        id: "job-8",
+        title: "Senior Data Scientist",
+        company: "Flipkart",
+        logo: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=100&h=100&fit=crop",
+        location: "Remote (Bangalore)",
+        type: "Full-time",
+        salary: "₹40L - ₹60L",
+        postedAt: "6h ago",
+        requirements: ["Python", "Machine Learning", "SQL"],
+        level: "Senior",
+        category: "Data Science",
+        isNew: true,
+        color: "bg-indigo-100",
+        description: "Build scalable ML models for e-commerce recommendations..."
+    },
+    {
+        id: "job-9",
+        title: "HR Specialist",
+        company: "Swiggy",
+        logo: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=100&h=100&fit=crop",
+        location: "Remote (India)",
+        type: "Full-time",
+        salary: "₹8L - ₹12L",
+        postedAt: "2d ago",
+        requirements: ["Recruitment", "Employee Relations"],
+        level: "Mid level",
+        category: "Human Resources",
+        isNew: false,
+        color: "bg-rose-100",
+        description: "Manage end-to-end recruitment and employee engagement..."
+    }
+];
+
+export const MOCK_COMPANIES = [
+    { id: "c1", name: "TechCorp", logo: "https://github.com/shadcn.png" },
+    { id: "c2", name: "Designify", logo: "https://github.com/shadcn.png" }
+];
